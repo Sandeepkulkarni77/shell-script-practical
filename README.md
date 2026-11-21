@@ -24,3 +24,4 @@ by covering real-world logic and commonly used constructs.
 Make a script executable:
 ```bash
 chmod +x script_name.sh
+..
